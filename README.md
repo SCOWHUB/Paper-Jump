@@ -1,6 +1,6 @@
 # Paper Jump
 
-[Скачать Paper Jump 1.1.1 для Windows x64](https://github.com/SCOWHUB/Paper-Jump/releases/download/v1.1.1/PaperJump.exe)
+[Скачать Paper Jump 1.1.1 для Windows x64](https://github.com/SCOWHUB/Paper-Jump/releases/download/v1.1.1/01-PaperJump.exe)
 
 Paper Jump открывает заказы по номеру. Проверка обновлений при запуске включается в настройках. Приложение предлагает установить новую версию, когда она доступна.
 
